@@ -1,1 +1,1 @@
-Welcome to the TicTacToe_Gruppe_B wiki!
+Wilkommen im TicTacToe Wiki der Gruppe B! 
